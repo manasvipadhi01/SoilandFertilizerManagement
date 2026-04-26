@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <display-name>SoilandFertilizerManagementt</display-name>
+
+    <!-- ✅ HOME PAGE FIRST -->
+    <welcome-file-list>
+        <welcome-file>home.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- ================= SERVLET MAPPINGS ================= -->
+
+    <!-- LOGIN -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>controller.LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- REGISTER -->
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>controller.RegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- LOGOUT -->
+    <servlet>
+        <servlet-name>LogoutServlet</servlet-name>
+        <servlet-class>controller.LogoutServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LogoutServlet</servlet-name>
+        <url-pattern>/logout</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- SOIL -->
+    <servlet>
+        <servlet-name>SoilServlet</servlet-name>
+        <servlet-class>controller.SoilServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SoilServlet</servlet-name>
+        <url-pattern>/soil</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- ADMIN -->
+    <servlet>
+        <servlet-name>AdminServlet</servlet-name>
+        <servlet-class>controller.AdminServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AdminServlet</servlet-name>
+        <url-pattern>/admin</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- CROPS -->
+    <servlet>
+        <servlet-name>AddCropServlet</servlet-name>
+        <servlet-class>controller.AddCropServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddCropServlet</servlet-name>
+        <url-pattern>/addCrop</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateCropServlet</servlet-name>
+        <servlet-class>controller.UpdateCropServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UpdateCropServlet</servlet-name>
+        <url-pattern>/updateCrop</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteCropServlet</servlet-name>
+        <servlet-class>controller.DeleteCropServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteCropServlet</servlet-name>
+        <url-pattern>/deleteCrop</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- FERTILIZERS -->
+    <servlet>
+        <servlet-name>AddFertilizerServlet</servlet-name>
+        <servlet-class>controller.AddFertilizerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddFertilizerServlet</servlet-name>
+        <url-pattern>/addFertilizer</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateFertilizerServlet</servlet-name>
+        <servlet-class>controller.UpdateFertilizerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UpdateFertilizerServlet</servlet-name>
+        <url-pattern>/updateFertilizer</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>DeleteFertilizerServlet</servlet-name>
+        <servlet-class>controller.DeleteFertilizerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteFertilizerServlet</servlet-name>
+        <url-pattern>/deleteFertilizer</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- FARMERS -->
+    <servlet>
+        <servlet-name>DeleteFarmerServlet</servlet-name>
+        <servlet-class>controller.DeleteFarmerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteFarmerServlet</servlet-name>
+        <url-pattern>/deleteFarmer</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateFarmerServlet</servlet-name>
+        <servlet-class>controller.UpdateFarmerServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UpdateFarmerServlet</servlet-name>
+        <url-pattern>/updateFarmer</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- SOIL DELETE -->
+    <servlet>
+        <servlet-name>DeleteSoilServlet</servlet-name>
+        <servlet-class>controller.DeleteSoilServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteSoilServlet</servlet-name>
+        <url-pattern>/deleteSoil</url-pattern>
+    </servlet-mapping>
+
+</web-app>
